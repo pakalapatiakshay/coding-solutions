@@ -8,7 +8,8 @@ int main() {
     char c;
     float f;
     double d ;
-    cin >> a >> b >> c >> f>> d ;
-    cout << a << "\n" << b << "\n" << c << "\n" << f << "\n" << d;
+     scanf("%d %ld %c %f %lf", &a, &b, &c, &f, &d);
+
+    printf("%d\n%ld\n%c\n%f\n%lf\n", a, b, c, f, d);
     return 0;
 }
