@@ -60,7 +60,7 @@ Print each element on a new line in the same order it was received as input. Not
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-20T04:59:24.286Z  
+**Submitted:** 2026-12-20T05:06:06.820Z  
 
 ```cpp
 #include <iostream>
@@ -73,8 +73,9 @@ int main() {
     char c;
     float f;
     double d ;
-    cin >> a >> b >> c >> f>> d ;
-    cout << a << "\n" << b << "\n" << c << "\n" << f << "\n" << d;
+     scanf("%d %ld %c %f %lf", &a, &b, &c, &f, &d);
+
+    printf("%d\n%ld\n%c\n%f\n%lf\n", a, b, c, f, d);
     return 0;
 }
 
